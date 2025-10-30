@@ -7,7 +7,7 @@ import androidx.recyclerview.widget.RecyclerView
  * the necessary things for any recycler view helper class to be working.
  *
  * @see RecyclerViewHelper**/
-open interface HasRecyclerView<T, VH : RecyclerView.ViewHolder> {
+open interface HasRecycelerView<T, VH : RecyclerView.ViewHolder> {
     var recyclerView: RecyclerView
 
     var listAdapter: ListAdapter<T, VH>

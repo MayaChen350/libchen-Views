@@ -10,7 +10,7 @@ import io.github.mayachen350.libchenviews.R
  *
  * It basically exposes the binding as well as an additional `isLoading` boolean.
  */
-internal abstract class BaseActivity<Binding : ViewBinding> : AppCompatActivity() {
+abstract class BaseActivity<Binding : ViewBinding> : AppCompatActivity() {
     var isLoading: Boolean = false
     protected lateinit var binding: Binding
 }
